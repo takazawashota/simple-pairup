@@ -1,0 +1,584 @@
+/* Simple PairUp Styles */
+
+/* General Styles */
+.spu-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+}
+
+.spu-success {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #c3e6cb;
+    border-radius: 4px;
+}
+
+/* Timeline Styles */
+.spu-timeline {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.spu-timeline h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.spu-posts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.spu-post-item {
+    background: #fff;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    padding: 20px;
+    transition: box-shadow 0.3s ease;
+}
+
+.spu-post-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.spu-post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.spu-author-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.spu-author-info img {
+    border-radius: 50%;
+}
+
+.spu-author-name {
+    font-weight: 600;
+    color: #333;
+}
+
+.spu-post-date {
+    color: #657786;
+    font-size: 14px;
+}
+
+.spu-post-title {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.spu-post-title a {
+    color: #1da1f2;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.spu-post-title a:hover {
+    color: #0d8bd9;
+}
+
+.spu-post-excerpt {
+    color: #555;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+.spu-post-footer {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e1e8ed;
+}
+
+/* Like Button Styles */
+.spu-like-btn {
+    background: none;
+    border: 1px solid #e1e8ed;
+    border-radius: 20px;
+    padding: 8px 16px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+    font-size: 14px;
+}
+
+.spu-like-btn:hover {
+    background-color: #fff0f5;
+    border-color: #ff1744;
+}
+
+.spu-like-btn.liked {
+    background-color: #fff0f5;
+    border-color: #ff1744;
+}
+
+.spu-like-btn.liked .spu-like-icon {
+    color: #ff1744;
+}
+
+.spu-like-icon {
+    color: #657786;
+    transition: color 0.2s;
+}
+
+.spu-like-count {
+    color: #333;
+    font-weight: 500;
+}
+
+.spu-post-likes {
+    margin: 20px 0;
+}
+
+/* Follow Button Styles */
+.spu-follow-btn {
+    background-color: #1da1f2;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.spu-follow-btn:hover {
+    background-color: #0d8bd9;
+}
+
+.spu-follow-btn.following {
+    background-color: #fff;
+    color: #1da1f2;
+    border: 1px solid #1da1f2;
+}
+
+.spu-follow-btn.following:hover {
+    background-color: #ffebee;
+    color: #ff1744;
+    border-color: #ff1744;
+}
+
+/* My Page Styles */
+.spu-mypage {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.spu-mypage-header {
+    background: #fff;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.spu-profile-avatar img {
+    border-radius: 50%;
+    border: 3px solid #1da1f2;
+}
+
+.spu-profile-info h2 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.spu-profile-stats {
+    display: flex;
+    gap: 20px;
+    color: #657786;
+}
+
+.spu-profile-stats span {
+    font-size: 14px;
+}
+
+/* Tabs */
+.spu-mypage-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid #e1e8ed;
+    margin-bottom: 20px;
+}
+
+.spu-tab {
+    padding: 15px 20px;
+    color: #657786;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s;
+}
+
+.spu-tab:hover {
+    color: #1da1f2;
+}
+
+.spu-tab.active {
+    color: #1da1f2;
+    border-bottom-color: #1da1f2;
+    font-weight: 600;
+}
+
+.spu-mypage-content {
+    background: #fff;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+/* Profile Edit Form */
+.spu-profile-edit h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.spu-profile-edit form p {
+    margin-bottom: 20px;
+}
+
+.spu-profile-edit label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.spu-profile-edit input[type="text"],
+.spu-profile-edit input[type="email"],
+.spu-profile-edit input[type="url"],
+.spu-profile-edit textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e1e8ed;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.spu-profile-edit textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.spu-profile-edit .button {
+    background-color: #1da1f2;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.spu-profile-edit .button:hover {
+    background-color: #0d8bd9;
+}
+
+/* Login/Register Forms */
+.spu-login-form,
+.spu-register-form {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+}
+
+.spu-login-form h2,
+.spu-register-form h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+.spu-login-form form,
+.spu-register-form form {
+    margin-bottom: 20px;
+}
+
+.spu-login-form label,
+.spu-register-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.spu-login-form input[type="text"],
+.spu-login-form input[type="email"],
+.spu-login-form input[type="password"],
+.spu-register-form input[type="text"],
+.spu-register-form input[type="email"],
+.spu-register-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e1e8ed;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.spu-login-form p,
+.spu-register-form p {
+    margin-bottom: 15px;
+}
+
+.spu-login-form input[type="submit"],
+.spu-register-form input[type="submit"] {
+    width: 100%;
+    background-color: #1da1f2;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.spu-login-form input[type="submit"]:hover,
+.spu-register-form input[type="submit"]:hover {
+    background-color: #0d8bd9;
+}
+
+.spu-register-link,
+.spu-login-link {
+    text-align: center;
+    color: #657786;
+    font-size: 14px;
+}
+
+.spu-register-link a,
+.spu-login-link a {
+    color: #1da1f2;
+    text-decoration: none;
+}
+
+.spu-register-link a:hover,
+.spu-login-link a:hover {
+    text-decoration: underline;
+}
+
+.required {
+    color: #ff1744;
+}
+
+/* Pagination */
+.spu-pagination {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.spu-pagination .page-numbers {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 4px;
+    background: #fff;
+    border: 1px solid #e1e8ed;
+    border-radius: 4px;
+    color: #1da1f2;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.spu-pagination .page-numbers:hover {
+    background-color: #f5f8fa;
+}
+
+.spu-pagination .page-numbers.current {
+    background-color: #1da1f2;
+    color: #fff;
+    border-color: #1da1f2;
+}
+
+/* Liked Posts and View History */
+.spu-liked-posts h3,
+.spu-view-history h3,
+.spu-my-posts h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* Create Post Form */
+.spu-create-post {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.spu-create-post h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.spu-create-post form p {
+    margin-bottom: 20px;
+}
+
+.spu-create-post label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.spu-create-post input[type="text"],
+.spu-create-post textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e1e8ed;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.spu-create-post .large-text {
+    width: 100%;
+}
+
+.spu-create-post textarea {
+    resize: vertical;
+    min-height: 300px;
+}
+
+.spu-create-post .button {
+    background-color: #1da1f2;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.spu-create-post .button:hover {
+    background-color: #0d8bd9;
+}
+
+.spu-create-post .button:disabled {
+    background-color: #aab8c2;
+    cursor: not-allowed;
+}
+
+.spu-form-message {
+    margin-bottom: 20px;
+}
+
+/* My Posts */
+.spu-my-posts .spu-post-meta {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #e1e8ed;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.spu-my-posts .spu-post-meta a {
+    color: #1da1f2;
+    text-decoration: none;
+}
+
+.spu-my-posts .spu-post-meta a:hover {
+    text-decoration: underline;
+}
+
+.spu-my-posts .spu-post-status {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .spu-timeline,
+    .spu-mypage {
+        padding: 10px;
+    }
+
+    .spu-mypage-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .spu-profile-stats {
+        justify-content: center;
+    }
+
+    .spu-mypage-tabs {
+        flex-wrap: wrap;
+    }
+
+    .spu-tab {
+        flex: 1;
+        text-align: center;
+        min-width: 100px;
+    }
+
+    .spu-post-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .spu-login-form,
+    .spu-register-form {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+}
+
+/* Loading State */
+.spu-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Animation */
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+.spu-like-btn.liked .spu-like-icon {
+    animation: pulse 0.3s ease-in-out;
+}
